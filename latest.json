@@ -6,7 +6,7 @@
     "android": {
       "url": "https://raw.githubusercontent.com/phenix18/phenix18-fid-guard/main/Fid-guard-3.7.1.apk",
       "minSdk": 26,
-      "sha256": "4210d48e1056b356bcdf0e19ad388235c2666c1acdc70090eed4b406b9f567f0",
+      "sha256": "6d7416dbdd80a6e3277d252fa9151e4e6fdfba272b00827fb3e0d58ac5857f5c",
       "versionCode": 371
     }
   }
